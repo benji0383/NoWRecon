@@ -59,6 +59,7 @@ sudo setcap cap_net_raw+ep $(readlink -f $(which python3))
 ```bash
 python -m subscout.cli
 ```
+<img width="818" height="337" alt="2026-11-05_10-37" src="https://github.com/user-attachments/assets/c0379925-3a29-4b9c-8e22-049e72c50ab5" />
 
 Shows the banner, walks you through a guided setup (pick a mode:
 passive / active / deep / custom), offers a default preset or manual
